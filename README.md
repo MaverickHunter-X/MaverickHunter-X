@@ -25,8 +25,13 @@
 <p align="center"><img width="150" height="20" alt="tumblr_cc990f73e9e5691b9a65f0a1dbcc7aa3_65781d5e_250" src="https://github.com/user-attachments/assets/c7c10c1c-4779-4d6c-98a4-9121bd12bbeb" />
 <p align="center"> <img width="150" height="20" alt="blinkiesCafe-4z" src="https://github.com/user-attachments/assets/e6dcc211-4bf8-42d9-95a1-9d7bec1fede8"/> </p>
 
+<p align="center"> <img width="400" height="16" alt="tumblr_197856fbe164b1f9aa06777312ba878a_8e850e33_400" src="https://github.com/user-attachments/assets/72c7fba5-0019-4b6d-a0a2-1ae8c4862378" /> </p>
 
-
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31qs3aqxf5vgj3zwthqqrhi7uh6q&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31qs3aqxf5vgj3zwthqqrhi7uh6q&cover_image=true&theme=default&show_offline=false&background_color=181616&interchange=false&profanity=false&hide_remaster=false&bar_color=2c82dd&bar_color_cover=false">
+  </a>
+</p>
 
 
 <p align="center"> <img width="780" alt="tumblr_bb34ec8ff14477cdca720a434ea6840f_623eb2c1_400" src="https://github.com/user-attachments/assets/0c637914-e6ca-4338-b4f6-72d6253ebcab" /> </p>
