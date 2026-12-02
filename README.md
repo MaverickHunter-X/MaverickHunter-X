@@ -8,9 +8,8 @@
 <p align="center"> <img width="400" height="16" alt="tumblr_197856fbe164b1f9aa06777312ba878a_8e850e33_400" src="https://github.com/user-attachments/assets/72c7fba5-0019-4b6d-a0a2-1ae8c4862378" /> </p>
 <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&duration=1&pause=1000&color=1976D2&center=true&vCenter=true&repeat=false&width=435&lines=my+main+fandoms+are+megaman,+transformers," alt="Typing SVG" /></a><a href="https://git.io/typing-svg"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&duration=1&pause=1000&color=1E88E5&center=true&vCenter=true&repeat=false&width=435&lines=Ultrakill%2C+Mortal+kombat%2C+retro+mecha+media+and+more" alt="Typing SVG" /></a><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&duration=1&pause=1000&color=03A9F4&center=true&vCenter=true&repeat=false&width=435&lines=i+also+enjoy+music%2C+particularly+metal" alt="Typing SVG" /></a><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&duration=1&pause=1000&color=29B6F6&center=true&vCenter=true&repeat=false&width=435&lines=i+enjoy+bands+like+jinjer%2C+whitechapel%2C+Linkin+park+etc" alt="Typing SVG" /></a> </p>
 <p align="center"> <img width="400" height="16" alt="tumblr_197856fbe164b1f9aa06777312ba878a_8e850e33_400" src="https://github.com/user-attachments/assets/72c7fba5-0019-4b6d-a0a2-1ae8c4862378" /> </p>
-<p align="center"> 
-  
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&duration=1&pause=1000&color=29B6F6&center=true&vCenter=true&repeat=false&width=435&lines=%40DWN-INFINITY+is+my+partner" alt="Typing SVG" /></a>
+<p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&duration=1&pause=1000&color=29B6F6&center=true&vCenter=true&repeat=false&width=435&lines=%40DWN-INFINITY+is+my+lovely+fantastic+awesome+partner" alt="Typing SVG" /></a><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&duration=1&pause=1000&color=F60000&center=false&vCenter=false&repeat=false&width=435&lines=Zero!" alt="Typing SVG" /></a>
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&duration=1&pause=1000&color=00BCD4&center=true&vCenter=true&repeat=false&width=435&lines=%28romantic+partner+in+char+ONLY.+not+out+of+char.%29" alt="Typing SVG" /></a>
 <p align="center"> <img width="400" height="16" alt="tumblr_197856fbe164b1f9aa06777312ba878a_8e850e33_400" src="https://github.com/user-attachments/assets/72c7fba5-0019-4b6d-a0a2-1ae8c4862378" /> </p>
 
 
@@ -33,5 +32,3 @@
 
 
 <p align="center"> <img width="780" alt="tumblr_bb34ec8ff14477cdca720a434ea6840f_623eb2c1_400" src="https://github.com/user-attachments/assets/0c637914-e6ca-4338-b4f6-72d6253ebcab" /> </p>
-
-wip
