@@ -22,7 +22,7 @@
 <p align="center"><img width="150" height="20" alt="tumblr_cc990f73e9e5691b9a65f0a1dbcc7aa3_65781d5e_250" src="https://github.com/user-attachments/assets/c7c10c1c-4779-4d6c-98a4-9121bd12bbeb" />
 <p align="center"> <img width="150" height="20" alt="enter22222" src="https://files.catbox.moe/rng15w.gif"/> </p>
 
-<img src="https://pixelsafari.neocities.org/favicon/object/tech/console4.gif"/> <p align="center"> <img width="400" height="16" alt="tumblr_197856fbe164b1f9aa06777312ba878a_8e850e33_400" src="https://github.com/user-attachments/assets/72c7fba5-0019-4b6d-a0a2-1ae8c4862378" /> </p>
+<p align="center"> <img src="https://pixelsafari.neocities.org/favicon/object/tech/console4.gif"/>  <img width="400" height="16" alt="tumblr_197856fbe164b1f9aa06777312ba878a_8e850e33_400" src="https://github.com/user-attachments/assets/72c7fba5-0019-4b6d-a0a2-1ae8c4862378" /> </p>
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31qs3aqxf5vgj3zwthqqrhi7uh6q&redirect=true">
@@ -30,7 +30,7 @@
   </a>
 </p>
 
-<img src="https://pixelsafari.neocities.org/favicon/object/tech/console4.gif"/> <p align="center"> <img width="400" height="16" alt="tumblr_197856fbe164b1f9aa06777312ba878a_8e850e33_400" src="https://github.com/user-attachments/assets/72c7fba5-0019-4b6d-a0a2-1ae8c4862378" /> </p>
+<p align="center"> <img src="https://pixelsafari.neocities.org/favicon/object/tech/console4.gif"/>  <img width="400" height="16" alt="tumblr_197856fbe164b1f9aa06777312ba878a_8e850e33_400" src="https://github.com/user-attachments/assets/72c7fba5-0019-4b6d-a0a2-1ae8c4862378" /> </p>
 
 <p align="center"> <img width="780" alt="tumblr_bb34ec8ff14477cdca720a434ea6840f_623eb2c1_400" src="https://github.com/user-attachments/assets/0c637914-e6ca-4338-b4f6-72d6253ebcab" /> </p>
 <p align="center"> <img width="150" height="150" src="https://files.catbox.moe/1c0kd0.png"/> </p>
